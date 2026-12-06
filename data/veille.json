@@ -1,5 +1,39 @@
 [
   {
+    "id": "20261206",
+    "date": "2026-12-06",
+    "date_affichage": "6 décembre 2026",
+    "titre": "Veille IA & Éducation : Accompagner, former et garder l'humain au cœur de la classe",
+    "introduction": "L'intégration rapide des outils d'intelligence artificielle transforme profondément les pratiques pédagogiques du primaire jusqu'à l'université. Face à cet engouement, les enseignants et les institutions se retrouvent confrontés à la nécessité d'établir un cadre clair et sécurisé d'utilisation. Il ne s'agit plus seulement de savoir si l'IA doit entrer en classe, mais de comprendre comment l'apprivoiser de manière critique et responsable. Entre impératifs de formation du personnel éducatif et intégration des outils numériques, les défis de l'équité et de la sécurité des données deviennent centraux. Cette semaine, notre sélection met en lumière l'importance cruciale d'une présence humaine attentive pour guider les élèves dans un monde façonné par l'IA. Découvrez les clés stratégiques et méthodologiques pour faire de l'IA un levier pédagogique pertinent.",
+    "breves": [
+      {
+        "titre": "Équipement et formation à l'IA : les établissements éducatifs face au défi du cadre",
+        "contenu": "Alors que les élèves et les étudiants adoptent l'intelligence artificielle générative à un rythme fulgurant, les établissements scolaires et universitaires peinent parfois à suivre le mouvement. Cette enquête d'Educpros souligne le besoin urgent de doter les infrastructures scolaires d'équipements adaptés et d'outils souverains. Toutefois, la simple mise à disposition de logiciels informatiques ne suffit pas à résoudre les fractures numériques. Les acteurs du terrain appellent unanimement à la création d'un cadre réglementaire et éthique clair pour encadrer ces nouveaux usages. La priorité absolue réside dans la formation massive du corps enseignant et du personnel administratif afin qu'ils maîtrisent les enjeux pédagogiques sous-jacents. Sans cette montée en compétences de la communauté éducative, l'utilisation de l'IA risque de renforcer les inégalités au lieu d'améliorer les apprentissages. Les universités et établissements secondaires doivent donc investir simultanément dans le matériel et dans l'ingénierie pédagogique. En guidant pas à pas les enseignants, l'institution peut transformer une appropriation empirique en une démarche pédagogique rigoureuse et émancipatrice.",
+        "source": "Educpros (L'Étudiant)",
+        "url": "https://www.letudiant.fr/educpros/enquetes/ia-et-education-les-etablissements-face-au-defi-de-l-equipement-et-de-la-formation.html"
+      },
+      {
+        "titre": "Enseigner à l'ère de l'IA : utiliser, expliquer et préparer les élèves",
+        "contenu": "Pour préparer efficacement les élèves du primaire et du secondaire à un avenir façonné par les technologies émergentes, les approches pédagogiques doivent dépasser la simple maîtrise technique. Cet article d'EdSurge propose un modèle articulé autour de trois piliers fondamentaux : utiliser l'IA, l'expliquer et préparer les élèves aux mutations sociétales. Utiliser l'IA permet d'enrichir la création de cours et d'individualiser les parcours d'apprentissage de manière ludique. Expliquer l'IA consiste à démystifier le fonctionnement des algorithmes, les biais d'entraînement et les limites éthiques de ces modèles. Enfin, préparer les étudiants implique de développer leur esprit critique, leur créativité et leurs compétences socio-émotionnelles, des facultés spécifiquement humaines. L'intégration réussie de ces technologies exige donc un changement de posture de l'enseignant, devenant davantage un facilitateur du savoir. Les écoles doivent encourager des projets interdisciplinaires où l'élève évalue la pertinence des réponses générées par les machines. En adoptant cette vision à 360 degrés, l'école ne subit plus le progrès technologique mais prépare activement des citoyens éclairés.",
+        "source": "EdSurge",
+        "url": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it"
+      },
+      {
+        "titre": "L'enseignant « dans la boucle » : une présence irremplaçable face aux failles de l'IA",
+        "contenu": "Malgré les promesses d'automatisation et de tutorat personnalisé offertes par l'IA, la présence humaine en classe demeure une condition préalable indispensable à la réussite éducative. Dans ce podcast d'EdSurge, les intervenants rappellent le concept clé d'enseignant « dans la boucle » pour garantir la qualité pédagogique. Les algorithmes d'IA souffrent fréquemment d'hallucinations, d'imprécisions cognitives ou d'un manque d'empathie face aux blocages des élèves. Seul un professeur expérimenté est capable de repérer les subtilités d'une mauvaise compréhension qu'un modèle informatique ne saurait détecter. De plus, la dimension relationnelle, le soutien émotionnel et la motivation dispensés en classe restent des leviers hors de portée des machines. L'IA doit donc être perçue comme un assistant d'appoint et non comme un substitut à l'expertise professionnelle de l'enseignant. Garder l'humain au centre garantit un cadre éthique et préserve le lien social indispensable à l'épanouissement des apprenants. L'enjeu actuel est d'utiliser ces technologies pour décharger l'enseignant des tâches répétitives afin qu'il consacre plus de temps au suivi individuel.",
+        "source": "EdSurge",
+        "url": "https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom"
+      },
+      {
+        "titre": "Didacticiels vidéo ou guides étape par étape : quelle méthode privilégier pour former au numérique ?",
+        "contenu": "Lorsqu'il s'agit d'enseigner l'utilisation de nouveaux logiciels ou d'outils numériques aux élèves ou aux collègues, le choix du support pédagogique s'avère déterminant. Une synthèse d'études scientifiques publiée par eLearning Industry compare l'efficacité des capsules vidéo par rapport aux fiches méthodologiques écrites. Les résultats montrent qu'une courte vidéo est idéale pour faire une démonstration globale et susciter l'intérêt visuel des apprenants. En revanche, pour exécuter précisément une tâche complexe, les apprenants préfèrent une fiche synthétique étape par étape, facilement balayable des yeux. Les vidéos longues s'avèrent souvent frustrantes lorsque l'utilisateur cherche une information spécifique pour débloquer sa pratique. Les chercheurs préconisent ainsi une approche hybride associant une courte séquence vidéo d'introduction à une fiche guidée écrite et évolutive. De plus, cette double démarche permet de concevoir des supports qui résistent mieux aux fréquentes mises à jour des interfaces logicielles. Pour les enseignants, cette méthodologie concrète offre un gain de temps précieux lors de la conception de leurs tutoriels pédagogiques.",
+        "source": "eLearning Industry",
+        "url": "https://elearningindustry.com/video-or-step-by-step-guide-what-research-says-about-teaching-software-tasks"
+      }
+    ],
+    "conclusion": "En conclusion, l'intégration de l'intelligence artificielle et des technologies éducatives ne doit pas s'effectuer au détriment de la relation pédagogique humaine. L'enjeu prioritaire pour les établissements réside dans la formation continue des enseignants pour leur permettre d'adopter des postures réflexives et critiques. En combinant la puissance de personnalisation de l'IA avec une méthodologie d'apprentissage adaptée, l'école peut offrir un accompagnement sur mesure à chaque élève. Il convient d'expérimenter pas à pas ces outils en classe tout en gardant l'esprit critique et l'empathie au cœur de nos pratiques."
+  },
+  {
     "id": "20261129",
     "date": "2026-11-29",
     "date_affichage": "29 novembre 2026",
